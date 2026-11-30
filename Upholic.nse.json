@@ -42838,5 +42838,110 @@
     "Option Stock Put Short": 1490947,
     "Total Long Contracts": 20359924,
     "Total Short Contracts": 20359924
+  },
+  {
+    "_id": {
+      "$oid": "6b0db6d0ad31b5043d004afa"
+    },
+    "Date": "2026-11-30",
+    "Client Type": "Client",
+    "Future Index Long": 148569,
+    "Future Index Short": 82166,
+    "Future Stock Long": 3056840,
+    "Future Stock Short": 242711,
+    "Option Index Call Long": 3418174,
+    "Option Index Put Long": 3840147,
+    "Option Index Call Short": 3501303,
+    "Option Index Put Short": 4188795,
+    "Option Stock Call Long": 1514823,
+    "Option Stock Put Long": 640070,
+    "Option Stock Call Short": 887882,
+    "Option Stock Put Short": 768487,
+    "Total Long Contracts": 12618624,
+    "Total Short Contracts": 9671344
+  },
+  {
+    "_id": {
+      "$oid": "6b0db6d0ad31b5043d004afb"
+    },
+    "Date": "2026-11-30",
+    "Client Type": "DII",
+    "Future Index Long": 54808,
+    "Future Index Short": 42658,
+    "Future Stock Long": 307731,
+    "Future Stock Short": 4302413,
+    "Option Index Call Long": 4865,
+    "Option Index Put Long": 47934,
+    "Option Index Call Short": 2229,
+    "Option Index Put Short": 2387,
+    "Option Stock Call Long": 1831,
+    "Option Stock Put Long": 41315,
+    "Option Stock Call Short": 295927,
+    "Option Stock Put Short": 14592,
+    "Total Long Contracts": 458484,
+    "Total Short Contracts": 4660206
+  },
+  {
+    "_id": {
+      "$oid": "6b0db6d0ad31b5043d004afc"
+    },
+    "Date": "2026-11-30",
+    "Client Type": "FII",
+    "Future Index Long": 39197,
+    "Future Index Short": 125816,
+    "Future Stock Long": 3433518,
+    "Future Stock Short": 2548671,
+    "Option Index Call Long": 679074,
+    "Option Index Put Long": 938725,
+    "Option Index Call Short": 763158,
+    "Option Index Put Short": 745467,
+    "Option Stock Call Long": 187851,
+    "Option Stock Put Long": 206636,
+    "Option Stock Call Short": 224455,
+    "Option Stock Put Short": 175561,
+    "Total Long Contracts": 5485001,
+    "Total Short Contracts": 4583128
+  },
+  {
+    "_id": {
+      "$oid": "6b0db6d0ad31b5043d004afd"
+    },
+    "Date": "2026-11-30",
+    "Client Type": "Pro",
+    "Future Index Long": 37547,
+    "Future Index Short": 29481,
+    "Future Stock Long": 672218,
+    "Future Stock Short": 376512,
+    "Option Index Call Long": 1147346,
+    "Option Index Put Long": 1342395,
+    "Option Index Call Short": 982770,
+    "Option Index Put Short": 1232553,
+    "Option Stock Call Long": 803177,
+    "Option Stock Put Long": 776482,
+    "Option Stock Call Short": 1099418,
+    "Option Stock Put Short": 705863,
+    "Total Long Contracts": 4779166,
+    "Total Short Contracts": 4426597
+  },
+  {
+    "_id": {
+      "$oid": "6b0db6d0ad31b5043d004afe"
+    },
+    "Date": "2026-11-30",
+    "Client Type": "TOTAL",
+    "Future Index Long": 280121,
+    "Future Index Short": 280121,
+    "Future Stock Long": 7470307,
+    "Future Stock Short": 7470307,
+    "Option Index Call Long": 5249460,
+    "Option Index Put Long": 6169202,
+    "Option Index Call Short": 5249460,
+    "Option Index Put Short": 6169202,
+    "Option Stock Call Long": 2507682,
+    "Option Stock Put Long": 1664503,
+    "Option Stock Call Short": 2507682,
+    "Option Stock Put Short": 1664503,
+    "Total Long Contracts": 23341275,
+    "Total Short Contracts": 23341275
   }
 ]
