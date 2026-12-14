@@ -7884,5 +7884,17 @@
     "Close": 25921.2,
     "Shares Traded": 247129531,
     "Turnover": 25764.3
+  },
+  {
+    "_id": {
+      "$oid": "6b1f67a957fb44a8f5c46758"
+    },
+    "Date": "08-DEC-2026",
+    "Open": 25885.15,
+    "High": 26142.05,
+    "Low": 25873.95,
+    "Close": 25935.35,
+    "Shares Traded": 358568264,
+    "Turnover": 35722.1
   }
 ]
