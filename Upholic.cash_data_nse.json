@@ -8578,5 +8578,25 @@
     "BUY VALUE": 13120.61,
     "SELL VALUE": 13565.06,
     "NET VALUE": -444.45
+  },
+  {
+    "_id": {
+      "$oid": "6b1ffc4b4da3774c92f1f905"
+    },
+    "CATEGORY": "DII **",
+    "DATE": "14-Dec-26",
+    "BUY VALUE": 14303.37,
+    "SELL VALUE": 13491.04,
+    "NET VALUE": 812.33
+  },
+  {
+    "_id": {
+      "$oid": "6b1ffc4b4da3774c92f1f906"
+    },
+    "CATEGORY": "FII/FPI *",
+    "DATE": "14-Dec-26",
+    "BUY VALUE": 15806.22,
+    "SELL VALUE": 14064.23,
+    "NET VALUE": 1741.99
   }
 ]
