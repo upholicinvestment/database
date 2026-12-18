@@ -20710,5 +20710,17 @@
     "DII Gross Purchase": 15790.01,
     "DII Gross Sales": 14439.52,
     "DII Net Purchase/Sales": 1350.49
+  },
+  {
+    "_id": {
+      "$oid": "6b2555ce8a663934245205ea"
+    },
+    "Date": "18-Dec-2026",
+    "FII Gross Purchase": 34773.36,
+    "FII Gross Sales": 30647.19,
+    "FII Net Purchase/Sales": 4126.17,
+    "DII Gross Purchase": 22763.41,
+    "DII Gross Sales": 22914.2,
+    "DII Net Purchase/Sales": -150.79
   }
 ]
