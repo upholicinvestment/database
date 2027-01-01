@@ -8064,5 +8064,29 @@
     "Close": 25274.85,
     "Shares Traded": 226924206,
     "Turnover": 21131.86
+  },
+  {
+    "_id": {
+      "$oid": "6b37d9ec5515914ffbbafc2f"
+    },
+    "Date": "01-JAN-2027",
+    "Open": 25206.3,
+    "High": 25339.95,
+    "Low": 25138.8,
+    "Close": 25275.5,
+    "Shares Traded": 128269060,
+    "Turnover": 13830.77
+  },
+  {
+    "_id": {
+      "$oid": "6b37d9ec5515914ffbbafc30"
+    },
+    "Date": "31-DEC-2026",
+    "Open": 25113.45,
+    "High": 25309.9,
+    "Low": 25045.1,
+    "Close": 25309.9,
+    "Shares Traded": 202000653,
+    "Turnover": 19288.99
   }
 ]
